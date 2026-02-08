@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Words Unsaid</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body, html { 
+            height: 100%; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background: #000; 
+            overflow-x: hidden; 
+            color: #ffffff;
+        }
+
+        /* Background Image Section */
+        .background-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            /* Houni t'7ott esm el taswira elli 3andek fil dossier */
+            background-image: url('image.jpg'); 
+            background-size: cover;
+            background-position: center;
+            /* El Blur wel Darkness */
+            filter: blur(15px) brightness(0.35); 
+            z-index: 0;
+            transform: scale(1.1);
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .text-block {
+            max-width: 600px;
+            margin-bottom: 100px;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1.5s forwards;
+        }
+
+        /* Timing mte3 dhouhour el klam */
+        .text-block:nth-child(1) { animation-delay: 0.8s; }
+        .text-block:nth-child(2) { animation-delay: 3s; }
+        .text-block:nth-child(3) { animation-delay: 5.5s; }
+
+        @keyframes fadeInUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h2 { 
+            font-weight: 300; 
+            font-size: 0.9rem; 
+            text-transform: uppercase; 
+            letter-spacing: 5px; 
+            color: #888; 
+            margin-bottom: 20px; 
+        }
+
+        p { 
+            font-size: 1.25rem; 
+            line-height: 1.8; 
+            font-weight: 300; 
+            color: #eee;
+        }
+        
+        .accent { 
+            color: #d4af37; /* Lawn dahbi mte3 hiba */
+            font-weight: 500; 
+        }
+
+        .line { 
+            width: 40px; 
+            height: 1px; 
+            background: rgba(255,255,255,0.2); 
+            margin: 30px auto; 
+        }
+
+        /* Scroll indicator */
+        .scroll-hint {
+            position: fixed;
+            bottom: 20px;
+            font-size: 0.8rem;
+            color: #555;
+            letter-spacing: 2px;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="background-container"></div>
+
+    <div class="container">
+        
+        <div class="text-block">
+            <h2>01. Nostalgie</h2>
+            <p>Melli kont ta9ra fl Bac kont nra fik akther tofla nerte7 m3aha. Kol chay ken simple .ema na7kiw belbehy w 3raftk blbehy wlkll. el klem ly bch n9oulou 7abet nal9a forsa bch na7kih direct m3ak ema nty me 5alitly 7ta forsa bch na7ki b7okm me tjewebch jemla. w nchllh 7ata ken me 3jbkch klem heka be9i me yetbadel chy benna</p>
+            <div class="line"></div>
+        </div>
+
+        <div class="text-block">
+            <h2>02. El Distance</h2>
+            <p>Nursing wala fac, el skout el twil mte3ek walla y9ala9ni. Ma n7ebbech nkoun just "Seen" yet9ra ki tifdha... 9adri 3andi akber men enni ntabba3 khyal.</p>
+            <div class="line"></div>
+        </div>
+
+        <div class="text-block">
+            <h2>03. L'i3tiraf</h2>
+            <p>Mel lekher, <span class="accent">enti 3andi mouch kima el ness el kol</span>. Ama ma nnejemch nkamal role "el sadi9" w ena nra fi rouhi nestahel blasa akber. ngl wsolt fatra tnajem t9oul obsessed w fmo5y 3le 7aja fl 7lel ekid, s7i7 mzlt mch 7ather mediyan bch n9oul hatha ema ke hadaf mawjoud, Hani 9oltlek el 79i9a, bch el skout hatha ya ykoun dakhla l7aja jdida, ya ykoun ekhret el mathi mte3na</p>
+        </div>
+
+        <div class="scroll-hint">SCROLL DOWN</div>
+    </div>
+
+</body>
+</html>
